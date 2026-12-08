@@ -3,4 +3,7 @@ version="$version_orig-1"
 
 git_src -b "debian/$version""_bpo13+1" "https://salsa.debian.org/go-team/compiler/golang.git"
 
-version_suffix=gl0~bp1877
+version_suffix=gl1~bp1877
+
+add_sbom "$dir/src" "" "golang-1.26" "$version_orig" "application"
+
