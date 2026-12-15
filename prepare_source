@@ -1,2 +1,3 @@
 apt_src golang-1.26
 add_sbom "$dir/src" "" "golang-1.26" "$version" "application"
+version_suffix=gl0
